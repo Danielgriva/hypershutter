@@ -2,8 +2,8 @@
 
 **HyperShutter** is an Android Camera2 computational photography app engineered to push smartphone camera sensors to their absolute hardware limits — and far beyond them — enabling **1-minute, 5-minute, 15-minute, 30-minute, and unlimited BULB (`∞`) long exposures** with live progressive preview and a 32-bit floating-point post-capture darkroom.
 
-> **Download Ready-to-Install APK:**
-> Grab the latest signed **`HyperShutter-v1.0.0.apk`** directly from the [**Releases page**](https://github.com/Danielgriva/hypershutter/releases/latest).
+> **Download Ready-to-Install Signed APK (1.2 MB):**
+> Direct download [**HyperShutter-v1.0.0.apk**](https://github.com/Danielgriva/hypershutter/raw/main/releases/HyperShutter-v1.0.0.apk) (or view the [**v1.0.0 Release**](https://github.com/Danielgriva/hypershutter/releases/tag/v1.0.0)).
 
 ---
 
