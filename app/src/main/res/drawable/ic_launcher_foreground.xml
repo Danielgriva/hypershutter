@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer long-exposure light arc (amber glow) -->
+    <path
+        android:pathData="M54,22 A32,32 0 1,1 26.3,70"
+        android:strokeColor="#FF9F1C"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Secondary cyan telemetry arc -->
+    <path
+        android:pathData="M24,62 A32,32 0 0,1 46,23"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Lens barrel inner ring -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:fillColor="#111622"
+        android:strokeColor="#2A3347"
+        android:strokeWidth="1.5" />
+
+    <!-- 6-Blade Iris Aperture Lines -->
+    <path
+        android:pathData="M54,30 L64,48 M74.8,42 L54,48 M74.8,66 L54,60 M54,78 L44,60 M33.2,66 L54,60 M33.2,42 L54,48"
+        android:strokeColor="#64748B"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round" />
+
+    <!-- Glowing Aperture Core (Infinity Photon Eye) -->
+    <path
+        android:pathData="M54,44 A10,10 0 1,1 53.99,44 Z"
+        android:fillColor="#FF9F1C" />
+    <path
+        android:pathData="M54,48.5 A5.5,5.5 0 1,1 53.99,48.5 Z"
+        android:fillColor="#06070A" />
+    <path
+        android:pathData="M57.5,50.5 A2,2 0 1,1 57.49,50.5 Z"
+        android:fillColor="#FFF7E6" />
+</vector>
